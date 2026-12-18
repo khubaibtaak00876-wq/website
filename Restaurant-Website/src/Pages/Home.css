@@ -1,0 +1,136 @@
+
+.home-hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600") center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+  padding: 80px 0;
+  animation: slideUp 1s ease;
+}
+
+.hero-content span,
+.welcome-text span,
+.home-special span {
+  color: #d4a017;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #d4a017;
+  color: #151515;
+  text-decoration: none;
+  padding: 14px 28px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: white;
+  color: black;
+  transform: translateY(-4px);
+}
+
+.welcome-section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.welcome-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.welcome-text {
+  padding: 30px;
+}
+
+.welcome-text h2,
+.home-special h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.welcome-text p {
+  color: #666;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.home-special {
+  background: #f7f7f7;
+  padding: 80px 0;
+}
+
+.dish-card {
+  background: white;
+  padding-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.dish-card:hover {
+  transform: translateY(-10px);
+}
+
+.dish-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.dish-card h4 {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.dish-card p {
+  color: #777;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .welcome-text {
+    padding: 25px 10px;
+  }
+}
